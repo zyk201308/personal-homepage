@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 - zyk</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">个人主页</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">首页</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">关于我</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">项目</a></li>
+                <li class="nav-item"><a href="#guestbook" class="nav-link">留言板</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">联系方式</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主页区域 -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 id="hero-name">zyk</h1>
+                <p id="hero-title">初中生</p>
+                <div class="typing-container">
+                    <span id="hero-subtitle">热爱编程 · 享受学习</span>
+                    <span class="typing-cursor"></span>
+                </div>
+                <div class="hero-social">
+                    <a href="#contact" class="btn">联系我</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="static/assets/img/头像.webp" alt="头像" class="avatar">
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">关于我 / About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="about-heading">👋 你好</h3>
+                    <p class="about-description">
+                        我是一名热爱编程的初中生，喜欢探索新事物，享受学习的过程。
+                        平时喜欢阅读、运动和动手实践，希望通过不断学习成长。
+                    </p>
+                </div>
+                <div class="about-text">
+                    <h3 class="about-heading">🌟 Hello</h3>
+                    <p class="about-description">
+                        I am a middle school student who loves programming, enjoys exploring new things, and embraces the learning process.
+                        I enjoy reading, sports, and hands-on practice, hoping to grow through continuous learning.
+                    </p>
+                </div>
+                <div class="about-skills">
+                    <h3 class="about-heading">💡 技能与兴趣 / Skills & Interests</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <span class="skill-icon">🖥️</span>
+                            <span class="skill-name">编程</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">📚</span>
+                            <span class="skill-name">阅读</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">🏃</span>
+                            <span class="skill-name">运动</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">🔧</span>
+                            <span class="skill-name">动手实践</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目经历 -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">项目经历 / Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>个人主页</h3>
+                    <p class="project-description">使用 HTML、CSS 和 JavaScript 构建的个人主页网站，展示我的个人信息和项目。</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>更多项目</h3>
+                    <p class="project-description">持续更新中...敬请期待更多有趣的项目！</p>
+                    <div class="project-tags">
+                        <span class="tag">待定</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 留言板 -->
+    <section id="guestbook" class="section">
+        <div class="container">
+            <h2 class="section-title">留言板 / Guestbook</h2>
+            <div class="guestbook-content">
+                <div class="guestbook-form">
+                    <h3>✨ 写下你的留言</h3>
+                    <form id="guestbookForm">
+                        <div class="form-group">
+                            <label for="visitorName">你的名字 / Your Name</label>
+                            <input type="text" id="visitorName" placeholder="请输入你的名字" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitorMessage">留言内容 / Message</label>
+                            <textarea id="visitorMessage" rows="4" placeholder="写下你想说的话..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn submit-btn">发送留言 / Send</button>
+                    </form>
+                </div>
+                <div class="guestbook-messages">
+                    <h3>💬 留言列表 / Messages</h3>
+                    <div id="messagesList" class="messages-list">
+                        <div class="message-item">
+                            <div class="message-header">
+                                <span class="message-author">访客示例</span>
+                                <span class="message-time">2025-01-01</span>
+                            </div>
+                            <p class="message-content">这是示例留言，欢迎在这里留下你的想法！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">联系方式 / Contact</h2>
+            <div class="contact-content">
+                <p class="contact-item">
+                    <strong>邮箱 Email:</strong> zyk201308@outlook.com
+                </p>
+                <p class="contact-item">
+                    <strong>GitHub:</strong> <a href="https://github.com/zyk201308" target="_blank">github.com/zyk201308</a>
+                </p>
+                <p class="contact-item">
+                    <strong>电话 Phone:</strong> 13173960715
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 zyk. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="static/js/main.js"></script>
+</body>
+</html>

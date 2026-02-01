@@ -1,0 +1,93 @@
+# 个人主页配置文件
+# Personal Homepage Configuration
+
+# 基本信息 / Basic Information
+name: "你的名字"
+name_en: "Your Name"
+title: "你的职位"
+title_en: "Your Position"
+subtitle: "简短的自我介绍"
+subtitle_en: "A brief self-introduction"
+
+# 联系方式 / Contact Information
+email: "your.email@example.com"
+github: "https://github.com/yourusername"
+linkedin: "https://linkedin.com/in/yourusername"
+
+# 关于我 / About Me
+about: |
+  在这里写下你的个人简介。介绍你的背景、兴趣、技能和目标。
+  可以包括教育背景、专业技能、研究领域等。
+  
+  This is where you write your personal introduction. 
+  Describe your background, interests, skills, and goals.
+  Include educational background, professional skills, research areas, etc.
+
+# 工作经历 / Work Experience
+experiences:
+  - date: "2023 - 至今"
+    date_en: "2023 - Present"
+    title: "职位名称"
+    title_en: "Position Title"
+    company: "公司名称"
+    company_en: "Company Name"
+    description: "在这里描述你的工作内容和成就。"
+    description_en: "Describe your work and achievements here."
+  
+  - date: "2021 - 2023"
+    date_en: "2021 - 2023"
+    title: "职位名称"
+    title_en: "Position Title"
+    company: "公司名称"
+    company_en: "Company Name"
+    description: "在这里描述你的工作内容和成就。"
+    description_en: "Describe your work and achievements here."
+
+# 项目经历 / Projects
+projects:
+  - name: "项目名称 1"
+    name_en: "Project Name 1"
+    description: "项目描述和主要功能。"
+    description_en: "Project description and main features."
+    tags: ["标签1", "标签2", "标签3"]
+    link: "https://github.com/yourusername/project1"
+  
+  - name: "项目名称 2"
+    name_en: "Project Name 2"
+    description: "项目描述和主要功能。"
+    description_en: "Project description and main features."
+    tags: ["标签1", "标签2"]
+    link: "https://github.com/yourusername/project2"
+  
+  - name: "项目名称 3"
+    name_en: "Project Name 3"
+    description: "项目描述和主要功能。"
+    description_en: "Project description and main features."
+    tags: ["标签1", "标签2", "标签3"]
+    link: "https://github.com/yourusername/project3"
+
+# 发表论文 / Publications
+publications:
+  - title: "论文标题"
+    title_en: "Paper Title"
+    authors: "作者1, 作者2, 作者3"
+    venue: "期刊/会议名称, 年份"
+    link: "https://doi.org/xxxx"
+
+# 荣誉奖项 / Awards
+awards:
+  - year: "2024"
+    title: "奖项名称"
+    title_en: "Award Name"
+    institution: "颁奖机构"
+    institution_en: "Awarding Institution"
+  
+  - year: "2023"
+    title: "奖项名称"
+    title_en: "Award Name"
+    institution: "颁奖机构"
+    institution_en: "Awarding Institution"
+
+# 页脚版权信息 / Footer Copyright
+copyright: "© 2025 你的名字. All rights reserved."
+copyright_en: "© 2025 Your Name. All rights reserved."
